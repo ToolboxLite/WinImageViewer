@@ -1,0 +1,8 @@
+/build/
+/dist/
+*.o
+*.res
+*.exe
+*.tmp
+.vscode/
+__pycache__/
